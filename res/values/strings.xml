@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Samridhi</string>
+    <string-array name="spinner">
+        <item>BCA 1st</item>
+        <item>BCA 2nd</item>
+        <item>BCA 3rd</item>
+        <item>BCA 4th</item>
+        <item>BCA 5th</item>
+        <item>BCA 6th</item>
+        <item>BCA 7th</item>
+        <item>BCA 8th</item>
+    </string-array>
+    <string name="creator">Created by Samridhi Adhikari</string>
+</resources>
